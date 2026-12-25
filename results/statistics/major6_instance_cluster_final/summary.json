@@ -1,0 +1,25 @@
+{
+  "analysis": "Major 6 reanalysis; development/validation set",
+  "source": "results/statistics/paired_unit_observations.csv",
+  "source_rows": 2160,
+  "methods": 9,
+  "base_instances": 80,
+  "scenario_replicates_per_instance": 3,
+  "training_replicates_averaged_within_instance_scenario": 3,
+  "independent_unit": "base instance",
+  "paired_units_per_comparison": 80,
+  "inferential_family": "8 baselines x 3 outcomes = 24 tests",
+  "continuous_ci": "pointwise two-sided 95% percentile bootstrap CI of the mean paired difference; resample base instances; no multiplicity adjustment applied to CIs",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20260901,
+  "test": "two-sided Wilcoxon signed-rank across instance-level paired differences; zero differences excluded (zero_method=wilcox); continuity correction disabled; method=auto",
+  "effect_size": "paired dz = mean paired difference / sample SD of paired differences",
+  "multiple_testing": "Holm correction across all 24 development-set tests",
+  "software": {
+    "python": "3.12.10",
+    "scipy": "1.16.1",
+    "numpy": "1.26.4"
+  },
+  "candidate_rollouts_treated_as_independent": false,
+  "passed": true
+}

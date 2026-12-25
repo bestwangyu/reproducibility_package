@@ -1,0 +1,5 @@
+method,cells,inference_protocol,makespan_mean,stability_cost_mean,budget_met_rate
+Main_greedy,9,greedy,118.5366997188992,1.5795438769790862,0.6458333333333334
+Static_DRL_greedy,9,greedy,122.83232401741877,2.4078565960129104,0.18333333333333332
+Main_Best_of_20,9,stochastic_budget_first_best_of_20,115.03291464911565,1.5093396926091778,0.9027777777777778
+Static_DRL_Best_of_20,9,stochastic_budget_first_best_of_20,120.89236381318834,1.7921995557844639,0.48750000000000004

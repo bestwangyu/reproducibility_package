@@ -1,0 +1,5 @@
+# Keep byte-exact protocol inputs and generated data across platforms.
+* -text
+*.csv whitespace=cr-at-eol
+*.zip binary
+*.pt binary

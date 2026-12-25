@@ -1,5 +1,6 @@
-# Core versions used in the archived experiments
-python==3.8.18
+# Historical training and frozen-checkpoint environment: CPython 3.8.18.
+# Install the interpreter separately. For the CPU extension use requirements-ijpr.txt instead.
+# The PyTorch build must match the intended device; see protocol/REPRODUCTION.md.
 torch==1.13.1
 numpy==1.24.3
 scipy==1.10.1

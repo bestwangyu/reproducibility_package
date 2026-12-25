@@ -1,26 +1,24 @@
 cff-version: 1.2.0
-message: "This is an unpublished v1.0.1 revision. The archived v1.0.0 is doi:10.5281/zenodo.23040391; acknowledge upstream sources."
+message: "Please cite this software version and acknowledge the upstream sources listed in THIRD_PARTY_NOTICES.md."
 type: software
-title: "Graph reinforcement learning for dynamic flexible job shop scheduling under composite disturbances with a schedule-stability budget: reproducibility package"
-version: 1.0.1
+title: "Schedule stability in dynamic flexible job shops: evaluating graph reinforcement learning from scenario replay to online rescheduling (reproducibility package)"
+version: "1.1.0"
 repository-code: "https://github.com/bestwangyu/reproducibility_package"
 url: "https://github.com/bestwangyu/reproducibility_package"
 license:
   - Apache-2.0
   - CC-BY-4.0
 abstract: >-
-  Reproducibility package for an event-driven graph reinforcement-learning workflow
-  for dynamic flexible job shop scheduling under composite disturbances with a
-  schedule-stability budget. Includes source code, inherited synthetic instances,
-  frozen checkpoints, experiment protocols, and archived result summaries.
+  Software and supporting data for evaluating schedule stability in dynamic
+  flexible job shops under job arrivals, machine failures and repairs. The
+  package includes graph reinforcement learning code, inherited synthetic
+  instances, frozen checkpoints, protocols and experimental results for
+  scenario replay and online rescheduling.
   Author-owned software and checkpoints are Apache-2.0; original experimental
   results and protocol documentation are CC BY 4.0. Third-party rights are retained.
 authors:
   - family-names: Wang
     given-names: Yu
-    affiliation: "School of Information Engineering and Artificial Intelligence, Henan Open University, Zhengzhou 450046, China"
-  - family-names: Ding
-    given-names: Xiaoyao
     affiliation: "School of Information Engineering and Artificial Intelligence, Henan Open University, Zhengzhou 450046, China"
 keywords:
   - flexible job shop scheduling
@@ -28,4 +26,6 @@ keywords:
   - graph reinforcement learning
   - machine failure
   - schedule stability
+  - budget constraint
+  - online rescheduling
   - reproducibility

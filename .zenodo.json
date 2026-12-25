@@ -1,15 +1,11 @@
 {
-  "title": "Graph reinforcement learning for dynamic flexible job shop scheduling under composite disturbances with a schedule-stability budget: reproducibility package",
+  "title": "Schedule stability in dynamic flexible job shops: evaluating graph reinforcement learning from scenario replay to online rescheduling (reproducibility package)",
   "upload_type": "software",
-  "version": "1.0.1",
-  "description": "<p>Reproducibility package accompanying the manuscript \"Graph reinforcement learning for dynamic flexible job shop scheduling under composite disturbances with a schedule-stability budget\", prepared for The International Journal of Advanced Manufacturing Technology. This record describes software and supporting research assets, not an accepted or published journal article.</p><p>The package includes event-driven scheduling code, reused synthetic FJSP instances, frozen checkpoints, protocols, and archived experimental summaries. Author-owned code and checkpoints are Apache-2.0; original experimental results and protocol documentation are CC BY 4.0. Inherited material retains its applicable terms. See LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md; the primary software-license metadata does not replace asset-specific terms.</p><p>Funding: Science and Technology Research Project of Henan Province, Grant No. 252102211058.</p>",
+  "version": "1.1.0",
+  "description": "<p>This software release supports the study of schedule stability in dynamic flexible job shops under job arrivals, machine failures and repairs. It includes graph reinforcement learning code, frozen checkpoints, reused synthetic instances, protocols and experimental results for scenario replay and online rescheduling. It is not a journal article.</p><p>Author-owned software and checkpoints are licensed under Apache-2.0. Original experimental results and protocol documentation are licensed under CC BY 4.0. Inherited materials retain their applicable terms. See LICENSE_SCOPE.md and THIRD_PARTY_NOTICES.md for asset-specific terms and attribution.</p>",
   "creators": [
     {
       "name": "Wang, Yu",
-      "affiliation": "School of Information Engineering and Artificial Intelligence, Henan Open University, Zhengzhou 450046, China"
-    },
-    {
-      "name": "Ding, Xiaoyao",
       "affiliation": "School of Information Engineering and Artificial Intelligence, Henan Open University, Zhengzhou 450046, China"
     }
   ],
@@ -21,14 +17,7 @@
     "graph reinforcement learning",
     "machine failure",
     "schedule stability",
-    "budget constraint"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.23040391",
-      "relation": "isNewVersionOf",
-      "resource_type": "software",
-      "scheme": "doi"
-    }
+    "budget constraint",
+    "online rescheduling"
   ]
 }

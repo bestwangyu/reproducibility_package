@@ -1,5 +1,6 @@
 # Generated reproduction outputs and logs
 outputs/
+ijpr_runs/
 *.log
 
 # Python caches and local environments
@@ -16,6 +17,7 @@ venv/
 
 # Temporary archives and local manuscript files
 *.zip
+!evidence/*.zip
 *.zipz
 *.pdf
 *.docx

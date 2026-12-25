@@ -1,0 +1,2805 @@
+{
+  "scenarios": [
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.708911,
+          "start_time": 2.052623
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 3.200174
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 3.914149,
+          "start_time": 3.305291
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 3.07364,
+          "start_time": 7.389227
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.016058,
+          "start_time": 9.283377
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_021",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 3.051195,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 2.651023
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.029419,
+          "start_time": 5.372571
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.143664,
+          "start_time": 7.468275
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.930126,
+          "start_time": 26.735217
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_022",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.504539,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 3.408361
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.789667,
+          "start_time": 3.573811
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.627727,
+          "start_time": 6.508168
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.232814,
+          "start_time": 10.928453
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_023",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 1.610922,
+          "start_time": 3.582432
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.56669,
+          "start_time": 7.015703
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 17.571398,
+          "start_time": 8.550702
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.246736,
+          "start_time": 10.169985
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.503139,
+          "start_time": 23.975668
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_024",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 5.302253,
+          "start_time": 5.343123
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 15.761366
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.172666,
+          "start_time": 19.573931
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 5.266819,
+          "start_time": 22.331762
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.24209,
+          "start_time": 60.364966
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_025",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.848802,
+          "start_time": 2.268722
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.996909,
+          "start_time": 2.796618
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 2.80364
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.544929,
+          "start_time": 7.25033
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 11.850078
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_026",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 1.559659,
+          "start_time": 1.850391
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 3.255318,
+          "start_time": 4.521753
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.784244,
+          "start_time": 18.285158
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 6.058657,
+          "start_time": 18.686346
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.938346,
+          "start_time": 26.938171
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_027",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 1.497446,
+          "start_time": 1.364208
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 3.27428,
+          "start_time": 2.272932
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 2.581555
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 3.144193,
+          "start_time": 3.762639
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 70.74535
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_028",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.938869,
+          "start_time": 1.203916
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 6.904479,
+          "start_time": 2.324797
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 2.674824
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.169967,
+          "start_time": 10.223777
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_029",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.661428,
+          "start_time": 1.34762
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.093496,
+          "start_time": 6.424851
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.00302,
+          "start_time": 14.128783
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.861771,
+          "start_time": 15.397071
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 5.241751,
+          "start_time": 33.074188
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_030",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 0.860298,
+          "start_time": 2.039448
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.306379,
+          "start_time": 2.327524
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 7.032487,
+          "start_time": 2.90054
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.346624,
+          "start_time": 7.329509
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 7.199355,
+          "start_time": 22.154201
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_031",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 2.030531,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.20104,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.911488,
+          "start_time": 2.685627
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 3.070386,
+          "start_time": 7.271211
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_032",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.231239,
+          "start_time": 4.646887
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.721898,
+          "start_time": 15.901735
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.717479,
+          "start_time": 19.930121
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.969151,
+          "start_time": 38.746301
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_033",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 1.026885
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 1.238308
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.689247,
+          "start_time": 3.774371
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.987494,
+          "start_time": 4.318728
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.064089,
+          "start_time": 4.538974
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_034",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.64325,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.552372,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 2.889227
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.286342,
+          "start_time": 5.980589
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.641043,
+          "start_time": 14.13856
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_035",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 5.856114,
+          "start_time": 1.372828
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 3.209764,
+          "start_time": 2.853836
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 3.368765
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 5.657041
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 12.449774
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_036",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 4.07652,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 2.54769
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 4.416236
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.005818,
+          "start_time": 8.54696
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 24.711595
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_037",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 7.222882,
+          "start_time": 3.746575
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.059305,
+          "start_time": 5.990048
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.139871,
+          "start_time": 9.155709
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.678027,
+          "start_time": 16.606437
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.759965,
+          "start_time": 30.413805
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_038",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 3.889157,
+          "start_time": 1.096803
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 5.151744,
+          "start_time": 1.435873
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.614499,
+          "start_time": 1.577528
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.889241,
+          "start_time": 2.665783
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 7.238406,
+          "start_time": 5.700766
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_039",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 1.591831,
+          "start_time": 1.146508
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.197582,
+          "start_time": 1.185669
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.913379,
+          "start_time": 1.593251
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.948946,
+          "start_time": 5.667798
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.119564,
+          "start_time": 6.06403
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_040",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 1.956575,
+          "start_time": 1.045633
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.968151,
+          "start_time": 1.192913
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.409437,
+          "start_time": 1.642656
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.959715,
+          "start_time": 11.642474
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.980141,
+          "start_time": 17.619506
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_041",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 0.896291,
+          "start_time": 1.442038
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 4.98925
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.419274,
+          "start_time": 6.894324
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.671595,
+          "start_time": 16.578261
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 5.027477,
+          "start_time": 16.770132
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_042",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 0.640003,
+          "start_time": 1.569985
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 6.445648,
+          "start_time": 1.600322
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.571287,
+          "start_time": 1.991205
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 7.982488,
+          "start_time": 8.840153
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 5.194019,
+          "start_time": 9.305806
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_043",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.511897,
+          "start_time": 4.005413
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.075807,
+          "start_time": 4.307124
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.215018,
+          "start_time": 5.108829
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.82355,
+          "start_time": 5.192936
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.83677,
+          "start_time": 10.852541
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_044",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.505486
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.855623,
+          "start_time": 2.371115
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.534858,
+          "start_time": 13.633608
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 19.739767
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_045",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 4.542856
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.024521,
+          "start_time": 7.440701
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 8.066483
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 24.675495
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_046",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 3.216733,
+          "start_time": 2.133941
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.751613,
+          "start_time": 2.38888
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.945581,
+          "start_time": 5.937888
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 15.068184
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.406906,
+          "start_time": 19.447138
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_047",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 3.003344,
+          "start_time": 1.320925
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.493727
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 4.003645,
+          "start_time": 6.490616
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.297888,
+          "start_time": 10.091689
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.027585,
+          "start_time": 29.578265
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_048",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 3.250756,
+          "start_time": 4.673944
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.968654,
+          "start_time": 7.171762
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 14.676269
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 15.742996
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.417689,
+          "start_time": 17.974053
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_049",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 4.21731,
+          "start_time": 1.978045
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 4.431792,
+          "start_time": 2.314737
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 7.740925
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.804705,
+          "start_time": 11.294209
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 5.006452,
+          "start_time": 25.536641
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_050",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 1.35645
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.937389,
+          "start_time": 4.041396
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.149917,
+          "start_time": 5.861507
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.033464,
+          "start_time": 16.691742
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 33.120724
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_051",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 3.33072,
+          "start_time": 1.376202
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.7335,
+          "start_time": 3.351531
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 9.040944
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 13.346701
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.548132,
+          "start_time": 26.803137
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_052",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 1.079194,
+          "start_time": 2.640924
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 3.694764,
+          "start_time": 3.859411
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.709059,
+          "start_time": 3.860045
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.926261,
+          "start_time": 19.985877
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 24.855444
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_053",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 11.774101,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.884754,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.99569,
+          "start_time": 1.283784
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 1.325208
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.029049,
+          "start_time": 5.520544
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_054",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 2.39077,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.696149,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.821489,
+          "start_time": 1.290332
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 2.282925
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 15.787705
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_055",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 0.564744,
+          "start_time": 2.016013
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 3.138613,
+          "start_time": 2.181692
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 4.983726
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.248206,
+          "start_time": 6.763107
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.375547,
+          "start_time": 14.447072
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_056",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 1.985817
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.987889,
+          "start_time": 2.819036
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.782496,
+          "start_time": 6.887251
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 12.550075
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 39.820971
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_057",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.427517,
+          "start_time": 2.79233
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 2.941471
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 2.994075
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.602947,
+          "start_time": 8.582185
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_058",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 2.658651,
+          "start_time": 1.134413
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.399081,
+          "start_time": 3.356603
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.514853,
+          "start_time": 4.499165
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.630778,
+          "start_time": 9.318207
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 4.369531,
+          "start_time": 23.801843
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_059",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 5.103226,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.569892,
+          "start_time": 1.130268
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.214166,
+          "start_time": 3.113352
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 3.12199,
+          "start_time": 5.455215
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.645871,
+          "start_time": 34.74005
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_060",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.459828,
+          "start_time": 4.585803
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 7.737394,
+          "start_time": 11.314698
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 4.092299,
+          "start_time": 17.066809
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 3.302952,
+          "start_time": 21.37381
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_061",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 7.743652,
+          "start_time": 1.540303
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 4.035534,
+          "start_time": 5.474721
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.861938,
+          "start_time": 10.637734
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.473232,
+          "start_time": 16.012571
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_062",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 2.170349,
+          "start_time": 1.84123
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.637566,
+          "start_time": 2.92709
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 3.584691,
+          "start_time": 7.957514
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 12.489124
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.854075,
+          "start_time": 18.441204
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_063",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 2.999366,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 4.487642,
+          "start_time": 1.158981
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.030698,
+          "start_time": 2.792864
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.163707,
+          "start_time": 8.390535
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.062518,
+          "start_time": 8.504393
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_064",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 0.801684,
+          "start_time": 1.949944
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.799778,
+          "start_time": 3.199298
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 5.220975,
+          "start_time": 5.541014
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 14.164819
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.068039,
+          "start_time": 14.262991
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_065",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.993016,
+          "start_time": 4.85916
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.436762,
+          "start_time": 8.424061
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.458356,
+          "start_time": 24.120884
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 3.885505,
+          "start_time": 26.056068
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 3.077795,
+          "start_time": 29.339103
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_066",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 3.231692,
+          "start_time": 5.304167
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 5.355363
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.862621,
+          "start_time": 6.109559
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.141553,
+          "start_time": 12.038821
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.475217,
+          "start_time": 29.353888
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_067",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 4.646695,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.755469,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 3.16799,
+          "start_time": 1.743654
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 4.472274,
+          "start_time": 4.249419
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.88349,
+          "start_time": 6.679497
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_068",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 1.281055,
+          "start_time": 5.124565
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.313981,
+          "start_time": 5.778689
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 9.449531
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.317497,
+          "start_time": 9.661987
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.938249,
+          "start_time": 26.407278
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_069",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.159759,
+          "start_time": 4.498428
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.754024,
+          "start_time": 5.837021
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 6.626281,
+          "start_time": 8.147674
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.714915,
+          "start_time": 38.470965
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_070",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 1.978791,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.072857,
+          "start_time": 1.720539
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.335734,
+          "start_time": 3.16959
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 3.699224
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.190389,
+          "start_time": 7.339605
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_071",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 2.834573,
+          "start_time": 2.476067
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.763083,
+          "start_time": 3.033205
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.165541,
+          "start_time": 6.673655
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.512912,
+          "start_time": 7.53982
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.552782,
+          "start_time": 14.80029
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_072",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 1.906488,
+          "start_time": 2.284459
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 4.092452
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.519213,
+          "start_time": 4.099432
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 3.907839,
+          "start_time": 5.911984
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 7.389818
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_073",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 0.699055,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.775441,
+          "start_time": 4.709294
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.897268,
+          "start_time": 8.744
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.464968,
+          "start_time": 11.593109
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.591043,
+          "start_time": 13.280554
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_074",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 1.818748,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 6.892881,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 6.35379,
+          "start_time": 7.482416
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 9.284268
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.915436,
+          "start_time": 13.774226
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_075",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 0.628319,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 3.256876,
+          "start_time": 1.265039
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 5.301857,
+          "start_time": 2.195086
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.154313,
+          "start_time": 2.367269
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 9.749316
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_076",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 1.099036,
+          "start_time": 3.076527
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.90959,
+          "start_time": 5.395774
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 7.499427
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.581303,
+          "start_time": 13.537568
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.661776,
+          "start_time": 14.280205
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_077",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 1.163204,
+          "start_time": 1.780539
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.726276,
+          "start_time": 4.679323
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 5.420909,
+          "start_time": 5.375457
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.542529,
+          "start_time": 10.660804
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.697453,
+          "start_time": 24.313758
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_078",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 2.804223,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.68813,
+          "start_time": 2.030653
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 5.500975,
+          "start_time": 10.041322
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 15.026204
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 5.569771,
+          "start_time": 17.27611
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_079",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 0.977143,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.462976,
+          "start_time": 3.084758
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.166059,
+          "start_time": 6.664249
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 4.178182,
+          "start_time": 11.471844
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.852155,
+          "start_time": 25.678451
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_080",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 1.474004,
+          "start_time": 1.911187
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 3.818738
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.250217,
+          "start_time": 8.373316
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.218131,
+          "start_time": 11.136328
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.050279,
+          "start_time": 18.441709
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_081",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 1.454097,
+          "start_time": 3.657936
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 4.704309
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 6.623346,
+          "start_time": 9.398484
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 4.270447,
+          "start_time": 9.901043
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 11.075531
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_082",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 0.569517,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.033943,
+          "start_time": 2.582797
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 4.312991,
+          "start_time": 3.018416
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.613983,
+          "start_time": 15.090913
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 43.039488
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_083",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 3.146289,
+          "start_time": 1.439828
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 1.876345
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.908377,
+          "start_time": 3.046668
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.745911,
+          "start_time": 5.107643
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.079113,
+          "start_time": 9.490019
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_084",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 3.962203,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.446961,
+          "start_time": 2.969005
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.353823,
+          "start_time": 11.323304
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 1.950742,
+          "start_time": 15.862519
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 5.694061,
+          "start_time": 17.118684
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_085",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 1.44433,
+          "start_time": 1.96698
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.204809,
+          "start_time": 4.725027
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.215075,
+          "start_time": 6.547439
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 6.957489
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.923453,
+          "start_time": 9.166053
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_086",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 6.043267,
+          "start_time": 1.37873
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.101945,
+          "start_time": 1.548745
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 3.603896,
+          "start_time": 7.255167
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.769652,
+          "start_time": 15.183707
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 26.079605
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_087",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 2.015503,
+          "start_time": 2.730977
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 8.209378
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.716279,
+          "start_time": 8.475247
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 6.236306,
+          "start_time": 15.096589
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 19.858399
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_088",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 12.976799,
+          "start_time": 2.227305
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 4.699825,
+          "start_time": 4.172788
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.777142,
+          "start_time": 5.703095
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 8.159243,
+          "start_time": 6.850282
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 3.175171,
+          "start_time": 10.8571
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_089",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 2.48959,
+          "start_time": 1.683032
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.60702,
+          "start_time": 1.765974
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.104905,
+          "start_time": 1.968003
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.497225,
+          "start_time": 9.079858
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 6.744929,
+          "start_time": 16.942791
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_090",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 2,
+          "repair_duration": 1.120018,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 8.976334
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.808333,
+          "start_time": 9.231155
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 3.571284,
+          "start_time": 11.898376
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.190916,
+          "start_time": 25.338207
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_091",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 2.900378,
+          "start_time": 2.307825
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.534308,
+          "start_time": 2.431901
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 3.974728,
+          "start_time": 7.125221
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 10.986466
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 5.562462,
+          "start_time": 12.573894
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_092",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 2.354735,
+          "start_time": 1.869162
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 2.967013,
+          "start_time": 4.140531
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 4.304195,
+          "start_time": 9.672359
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.983896,
+          "start_time": 10.329674
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 5.699649,
+          "start_time": 12.694531
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_093",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 1,
+          "repair_duration": 1.537523,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 6.060857,
+          "start_time": 7.047693
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.797776,
+          "start_time": 7.500349
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 3.765756,
+          "start_time": 14.093157
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.54475,
+          "start_time": 23.504096
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_094",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 1.929162,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 5.687178
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.69873,
+          "start_time": 5.871382
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.992979,
+          "start_time": 5.955187
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.771792,
+          "start_time": 11.11801
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_095",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 1.42149,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.715539,
+          "start_time": 1.945044
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 4.454446,
+          "start_time": 4.016019
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 2.204757,
+          "start_time": 5.09874
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 0.853208,
+          "start_time": 6.084135
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_096",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 0.5,
+          "start_time": 1.143164
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.727521,
+          "start_time": 3.417412
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 3.402607,
+          "start_time": 5.361635
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 2.517562,
+          "start_time": 21.760773
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.369031,
+          "start_time": 34.521935
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_097",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 3,
+          "repair_duration": 9.734726,
+          "start_time": 1.807597
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 0.5,
+          "start_time": 5.239245
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 13.401887,
+          "start_time": 7.403614
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 1.693116,
+          "start_time": 17.606157
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 1.125579,
+          "start_time": 21.503406
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_098",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 0,
+          "repair_duration": 6.256072,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 1.112562,
+          "start_time": 1.0
+        },
+        {
+          "machine_id": 4,
+          "repair_duration": 0.5,
+          "start_time": 1.107429
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 1.756995,
+          "start_time": 9.109976
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.5,
+          "start_time": 11.450022
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_099",
+      "schema_version": 1,
+      "seed": 20260828
+    },
+    {
+      "events": [
+        {
+          "machine_id": 4,
+          "repair_duration": 2.798545,
+          "start_time": 1.70197
+        },
+        {
+          "machine_id": 1,
+          "repair_duration": 2.858341,
+          "start_time": 2.674997
+        },
+        {
+          "machine_id": 3,
+          "repair_duration": 0.5,
+          "start_time": 4.024171
+        },
+        {
+          "machine_id": 0,
+          "repair_duration": 2.93485,
+          "start_time": 10.611438
+        },
+        {
+          "machine_id": 2,
+          "repair_duration": 0.641379,
+          "start_time": 15.237113
+        }
+      ],
+      "mean_repair_time": 2.0,
+      "mean_time_between_failures": 8.0,
+      "num_machines": 5,
+      "scenario_id": "heldout-breakdown:10j_5m_100",
+      "schema_version": 1,
+      "seed": 20260828
+    }
+  ],
+  "schema_version": 1
+}

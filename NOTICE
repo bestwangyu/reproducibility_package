@@ -1,5 +1,8 @@
-Reproducibility package for "Graph reinforcement learning for dynamic flexible job shop scheduling under composite disturbances with a schedule-stability budget"
+Schedule stability in dynamic flexible job shops: evaluating graph reinforcement learning from scenario replay to online rescheduling (reproducibility package)
 
+Software author for v1.1.0: Yu Wang.
+
+Historical notice retained from v1.0.1:
 Copyright (c) 2026 Yu Wang and Xiaoyao Ding for original contributions.
 
 This project extends the fjsp-drl implementation by the authors of:

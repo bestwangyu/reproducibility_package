@@ -1,0 +1,9 @@
+{
+  "analysis": "P0-C_compute_fairness",
+  "data_role": "development_validation_only",
+  "test_set_reused": false,
+  "evaluation_cells": 36,
+  "equal_protocol_comparisons": 2,
+  "scenario_hashes_match": true,
+  "passed": true
+}

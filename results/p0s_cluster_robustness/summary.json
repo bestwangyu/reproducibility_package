@@ -1,0 +1,17 @@
+{
+  "analysis": "P0-S_cluster_robustness",
+  "cluster_unit": "base_instance_filename",
+  "clusters": 100,
+  "evaluation_seed_blocks": [
+    20260825,
+    20260826,
+    20260827
+  ],
+  "training_seeds_averaged_within_instance_x_eval_seed": true,
+  "bootstrap_repeats": 10000,
+  "bootstrap_seed": 20260813,
+  "candidate_rollouts_treated_as_independent": false,
+  "comparisons": 18,
+  "all_reported_directions_stable_except_possible_budget_ties": true,
+  "passed": true
+}

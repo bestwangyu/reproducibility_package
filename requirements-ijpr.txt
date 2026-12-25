@@ -1,0 +1,7 @@
+# CPU experiments and statistical analysis: CPython 3.12.10, macOS.
+# Use a separate environment from requirements-reproduction.txt.
+# The entry points use tests/gym_compat.py if Gym is absent.
+torch==2.2.2
+numpy==1.26.4
+scipy==1.16.1
+matplotlib==3.10.3

@@ -2,9 +2,9 @@
 
 ## Author-owned contributions
 
-The author team selected the following terms on 29 September 2026. The submitting author confirmed attribution to Yu Wang and Xiaoyao Ding on 1 October 2026:
+The software author for v1.1.0 is Yu Wang. Historical attribution is retained: the author team selected the following terms on 29 September 2026, and the submitting author confirmed attribution to Yu Wang and Xiaoyao Ding on 1 October 2026 for the earlier release. The same terms apply to author-owned materials in this release:
 
-- Author-created experimental CSV/JSON/text results, protocol descriptions, and manifests: CC BY 4.0, with full terms in LICENSES/CC-BY-4.0.txt.
+- Author-created experimental results, protocol descriptions, and manifests, including those inside archives: CC BY 4.0, with full terms in LICENSES/CC-BY-4.0.txt. Packaging does not change the terms for inherited assets.
 - Author-created trained checkpoints, to the extent of the authors' rights: Apache-2.0, with full terms in LICENSE.
 
 Provide appropriate attribution, identify changes, and retain applicable licenses and source information. The full license texts govern. Author permission is not required for each use allowed by the applicable license, including permitted commercial use. The repository's manuscript-reproduction purpose does not create an additional restriction.

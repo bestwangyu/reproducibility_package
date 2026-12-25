@@ -1,0 +1,3 @@
+protocol,main_method,baseline_method,main_minus_static_makespan,main_minus_static_stability_cost,main_minus_static_budget_met_rate
+greedy,Main_greedy,Static_DRL_greedy,-4.29562429851957,-0.8283127190338242,0.4625
+best_of_20,Main_Best_of_20,Static_DRL_Best_of_20,-5.859449164072686,-0.2828598631752861,0.41527777777777775

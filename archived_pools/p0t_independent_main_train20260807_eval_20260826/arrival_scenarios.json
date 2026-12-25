@@ -1,0 +1,2005 @@
+{
+  "scenarios": [
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        11.146454,
+        28.249546
+      ],
+      "scenario_id": "heldout-arrival:3128_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.169781,
+        6.567128,
+        13.549799,
+        16.410043
+      ],
+      "scenario_id": "heldout-arrival:3129_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.544171,
+        12.164599,
+        13.980755,
+        17.881823
+      ],
+      "scenario_id": "heldout-arrival:3130_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        28.86597,
+        32.077853,
+        43.40256,
+        46.720369
+      ],
+      "scenario_id": "heldout-arrival:3131_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.414023,
+        19.033539,
+        21.400883,
+        23.596569
+      ],
+      "scenario_id": "heldout-arrival:3133_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        9.362479,
+        10.678855,
+        11.678855,
+        13.149648
+      ],
+      "scenario_id": "heldout-arrival:3134_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.253326,
+        33.093229,
+        34.935456,
+        48.5959
+      ],
+      "scenario_id": "heldout-arrival:3135_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.292347,
+        13.160747,
+        25.433802,
+        29.946092
+      ],
+      "scenario_id": "heldout-arrival:3136_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.154803,
+        11.809845,
+        23.792081,
+        33.055063
+      ],
+      "scenario_id": "heldout-arrival:3137_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.241758,
+        11.944545,
+        31.550372,
+        44.891119
+      ],
+      "scenario_id": "heldout-arrival:3138_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.378065,
+        28.474764,
+        45.766294,
+        46.766294
+      ],
+      "scenario_id": "heldout-arrival:3139_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        12.838794,
+        17.037481,
+        18.96448,
+        25.145999
+      ],
+      "scenario_id": "heldout-arrival:3140_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.377272,
+        25.346542,
+        43.085587,
+        48.749692
+      ],
+      "scenario_id": "heldout-arrival:3141_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.364652,
+        34.289381,
+        40.848771,
+        41.848771
+      ],
+      "scenario_id": "heldout-arrival:3142_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.193518,
+        7.914287,
+        10.677756,
+        23.220914
+      ],
+      "scenario_id": "heldout-arrival:3144_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.969141,
+        30.722833,
+        38.981936,
+        43.014444
+      ],
+      "scenario_id": "heldout-arrival:3145_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        8.056153,
+        16.753604,
+        17.753604,
+        19.4706
+      ],
+      "scenario_id": "heldout-arrival:3146_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.569805,
+        7.624148,
+        16.911347,
+        22.40737
+      ],
+      "scenario_id": "heldout-arrival:3147_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.033681,
+        22.509259,
+        28.146922,
+        29.146922
+      ],
+      "scenario_id": "heldout-arrival:3148_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        18.578972,
+        33.696611,
+        35.886554,
+        36.886554
+      ],
+      "scenario_id": "heldout-arrival:3149_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        21.052853,
+        28.420706,
+        29.475833,
+        34.341229
+      ],
+      "scenario_id": "heldout-arrival:3150_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.838183,
+        26.186756,
+        27.186756,
+        28.826177
+      ],
+      "scenario_id": "heldout-arrival:3151_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        29.384713,
+        30.662048,
+        47.157517,
+        58.066904
+      ],
+      "scenario_id": "heldout-arrival:3152_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.015196,
+        3.739233,
+        8.440187
+      ],
+      "scenario_id": "heldout-arrival:3153_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        7.409047,
+        22.903131,
+        23.903131
+      ],
+      "scenario_id": "heldout-arrival:3155_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        14.730832,
+        15.730832,
+        16.730832
+      ],
+      "scenario_id": "heldout-arrival:3156_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        16.014818,
+        31.414966,
+        37.976676,
+        50.362446
+      ],
+      "scenario_id": "heldout-arrival:3157_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.835646,
+        16.721035,
+        41.208003,
+        44.701277
+      ],
+      "scenario_id": "heldout-arrival:3158_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        7.282556,
+        15.492021,
+        23.219979
+      ],
+      "scenario_id": "heldout-arrival:3159_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        12.633131,
+        14.449991,
+        28.392774,
+        52.786075
+      ],
+      "scenario_id": "heldout-arrival:3200_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.315401,
+        8.728571,
+        11.783916,
+        38.872562
+      ],
+      "scenario_id": "heldout-arrival:3201_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        4.682538,
+        37.937036,
+        50.681659
+      ],
+      "scenario_id": "heldout-arrival:3202_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        11.897862,
+        20.089829,
+        23.65328,
+        25.016098
+      ],
+      "scenario_id": "heldout-arrival:3203_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.921849,
+        3.921849,
+        9.457677,
+        17.489448
+      ],
+      "scenario_id": "heldout-arrival:3205_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        4.890026,
+        6.805909,
+        16.62929
+      ],
+      "scenario_id": "heldout-arrival:3206_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        5.363022,
+        8.012748,
+        10.896432
+      ],
+      "scenario_id": "heldout-arrival:3207_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        25.629011,
+        27.707541,
+        44.975861,
+        61.241028
+      ],
+      "scenario_id": "heldout-arrival:3208_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.530723,
+        11.443205,
+        26.951387,
+        29.387803
+      ],
+      "scenario_id": "heldout-arrival:3209_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        11.125116,
+        13.845795,
+        16.884425
+      ],
+      "scenario_id": "heldout-arrival:3210_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.77428,
+        7.941543,
+        18.815178,
+        20.175894
+      ],
+      "scenario_id": "heldout-arrival:3211_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        20.595515,
+        28.626233,
+        31.194471,
+        35.580198
+      ],
+      "scenario_id": "heldout-arrival:3212_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        55.576507,
+        56.921745,
+        61.458663,
+        76.606028
+      ],
+      "scenario_id": "heldout-arrival:3213_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        9.807761,
+        20.805996,
+        28.932071,
+        43.875182
+      ],
+      "scenario_id": "heldout-arrival:3214_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.672452,
+        15.269216,
+        55.248773,
+        61.145343
+      ],
+      "scenario_id": "heldout-arrival:3216_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.244906,
+        21.373693,
+        48.321267,
+        58.068104
+      ],
+      "scenario_id": "heldout-arrival:3217_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.688395,
+        11.851459,
+        16.209094,
+        27.12117
+      ],
+      "scenario_id": "heldout-arrival:3218_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        9.31572,
+        15.331224,
+        16.87268,
+        19.397701
+      ],
+      "scenario_id": "heldout-arrival:3219_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.553562,
+        28.589738,
+        39.527742,
+        74.835183
+      ],
+      "scenario_id": "heldout-arrival:3220_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.612386,
+        11.636798,
+        64.791275,
+        66.918016
+      ],
+      "scenario_id": "heldout-arrival:3221_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.631938,
+        16.448992,
+        29.009219,
+        37.739914
+      ],
+      "scenario_id": "heldout-arrival:3222_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        13.266974,
+        18.805737,
+        24.028471,
+        39.71003
+      ],
+      "scenario_id": "heldout-arrival:3223_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.812886,
+        14.785274,
+        17.393905,
+        19.439487
+      ],
+      "scenario_id": "heldout-arrival:3225_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.178805,
+        6.407314,
+        7.407314,
+        26.346028
+      ],
+      "scenario_id": "heldout-arrival:3226_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        3.463184,
+        4.463184,
+        7.930428
+      ],
+      "scenario_id": "heldout-arrival:3227_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.878308,
+        4.242543,
+        6.626443,
+        12.817139
+      ],
+      "scenario_id": "heldout-arrival:3228_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.01462,
+        6.16307,
+        13.357185,
+        17.865228
+      ],
+      "scenario_id": "heldout-arrival:3229_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.27498,
+        3.682196,
+        7.715816,
+        22.288204
+      ],
+      "scenario_id": "heldout-arrival:3230_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.684647,
+        21.782974,
+        22.782974,
+        25.85913
+      ],
+      "scenario_id": "heldout-arrival:3231_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        6.301515,
+        14.059948,
+        15.059948
+      ],
+      "scenario_id": "heldout-arrival:3232_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.723536,
+        19.121738,
+        29.289935,
+        34.644822
+      ],
+      "scenario_id": "heldout-arrival:3233_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        12.517382,
+        17.931527,
+        41.952072
+      ],
+      "scenario_id": "heldout-arrival:3234_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.78943,
+        8.62858,
+        12.189039,
+        14.998031
+      ],
+      "scenario_id": "heldout-arrival:3235_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        17.229446,
+        25.258905
+      ],
+      "scenario_id": "heldout-arrival:3237_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.702179,
+        13.844585,
+        20.174533,
+        23.890756
+      ],
+      "scenario_id": "heldout-arrival:3238_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.524546,
+        4.61131,
+        12.6385,
+        17.571072
+      ],
+      "scenario_id": "heldout-arrival:3239_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.418024,
+        10.356265,
+        15.243774,
+        16.243774
+      ],
+      "scenario_id": "heldout-arrival:3240_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.739633,
+        10.58309,
+        11.58309,
+        15.59757
+      ],
+      "scenario_id": "heldout-arrival:3241_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        12.432943,
+        43.839654,
+        46.238999,
+        48.226745
+      ],
+      "scenario_id": "heldout-arrival:3242_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.605926,
+        13.395667,
+        16.141334,
+        20.151248
+      ],
+      "scenario_id": "heldout-arrival:3243_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        30.215372,
+        46.204976,
+        47.732318,
+        50.051942
+      ],
+      "scenario_id": "heldout-arrival:3244_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.814781,
+        19.134966,
+        25.772665,
+        29.813544
+      ],
+      "scenario_id": "heldout-arrival:3245_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        23.755335,
+        32.681061,
+        43.56938,
+        45.285785
+      ],
+      "scenario_id": "heldout-arrival:3246_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.356254,
+        12.430045,
+        22.606275,
+        33.583213
+      ],
+      "scenario_id": "heldout-arrival:3248_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        8.997134,
+        16.647144,
+        29.385142
+      ],
+      "scenario_id": "heldout-arrival:3249_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.873703,
+        9.43539,
+        21.872399,
+        22.872399
+      ],
+      "scenario_id": "heldout-arrival:3250_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.938418,
+        8.201053,
+        26.214706,
+        27.214706
+      ],
+      "scenario_id": "heldout-arrival:3251_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.518341,
+        14.242249,
+        21.821175,
+        40.022769
+      ],
+      "scenario_id": "heldout-arrival:3252_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.44902,
+        30.579399,
+        38.037263,
+        56.597872
+      ],
+      "scenario_id": "heldout-arrival:3253_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.74917,
+        13.426364,
+        22.427303,
+        50.524579
+      ],
+      "scenario_id": "heldout-arrival:3254_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.545782,
+        29.666818,
+        31.059402,
+        32.059402
+      ],
+      "scenario_id": "heldout-arrival:3255_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        5.995016,
+        10.431888,
+        12.264651
+      ],
+      "scenario_id": "heldout-arrival:3256_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.309578,
+        11.870094,
+        17.829949,
+        19.776085
+      ],
+      "scenario_id": "heldout-arrival:3257_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.038971,
+        11.071015,
+        16.489304,
+        21.274576
+      ],
+      "scenario_id": "heldout-arrival:3259_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.132885,
+        5.265817,
+        14.799395,
+        24.551517
+      ],
+      "scenario_id": "heldout-arrival:3300_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        13.725005,
+        15.187302,
+        23.369357,
+        25.750069
+      ],
+      "scenario_id": "heldout-arrival:3301_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.56864,
+        4.149139,
+        22.092127,
+        24.374928
+      ],
+      "scenario_id": "heldout-arrival:3302_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.49011,
+        29.850954,
+        44.070995,
+        48.212185
+      ],
+      "scenario_id": "heldout-arrival:3303_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.472473,
+        3.472473,
+        23.886136,
+        53.530335
+      ],
+      "scenario_id": "heldout-arrival:3304_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.321639,
+        15.664271,
+        33.078313,
+        38.089306
+      ],
+      "scenario_id": "heldout-arrival:3305_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        28.306994,
+        36.543463,
+        55.463468,
+        72.961406
+      ],
+      "scenario_id": "heldout-arrival:3306_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.355437,
+        13.812158,
+        26.514153,
+        30.330945
+      ],
+      "scenario_id": "heldout-arrival:3307_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.910992,
+        22.961034,
+        28.817623,
+        30.255712
+      ],
+      "scenario_id": "heldout-arrival:3308_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        12.328785,
+        20.183191,
+        21.183191,
+        22.484642
+      ],
+      "scenario_id": "heldout-arrival:3309_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.405912,
+        4.283694,
+        8.30117,
+        18.076914
+      ],
+      "scenario_id": "heldout-arrival:3311_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.823071,
+        8.829893,
+        11.621544,
+        16.857836
+      ],
+      "scenario_id": "heldout-arrival:3312_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.6542,
+        9.733161,
+        14.79896,
+        26.481401
+      ],
+      "scenario_id": "heldout-arrival:3313_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        17.008943,
+        23.712169,
+        53.37187,
+        58.69846
+      ],
+      "scenario_id": "heldout-arrival:3314_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.815374,
+        3.38035,
+        4.463824,
+        10.80292
+      ],
+      "scenario_id": "heldout-arrival:3315_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.971756,
+        6.253927,
+        15.063244,
+        18.225438
+      ],
+      "scenario_id": "heldout-arrival:3316_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    },
+    {
+      "initial_jobs": 6,
+      "mean_interarrival": 8.0,
+      "num_jobs": 10,
+      "release_times": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        14.879036,
+        18.693358,
+        20.146387,
+        21.146387
+      ],
+      "scenario_id": "heldout-arrival:3317_10j_5m",
+      "schema_version": 1,
+      "seed": 20260826
+    }
+  ],
+  "schema_version": 1
+}

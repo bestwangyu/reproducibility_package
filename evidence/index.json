@@ -1,0 +1,47 @@
+{
+  "mac_01": {
+    "receipts": 4,
+    "files": 319,
+    "sha256": "b08b7b2ba8f839e9d226522c5ce7a3c22058d60c3b473b05c9edd0cb58ef556c"
+  },
+  "fair20_01": {
+    "receipts": 3,
+    "files": 116,
+    "sha256": "aec7194decc7968adfac830786269978fac9317198c933a05f30b12b91ed4a06"
+  },
+  "fallback_01": {
+    "receipts": 3,
+    "files": 76,
+    "sha256": "2591aa93188256a251b054161d279c39e0bf44a61e94247228378655ed2ab0f7"
+  },
+  "confirmation_01": {
+    "receipts": 6,
+    "files": 427,
+    "sha256": "c89e653f29427f3dc7e5cfc5f7134d63338615779f9f88e558c8438afa766d03"
+  },
+  "p05_online_01": {
+    "receipts": 2,
+    "files": 2121,
+    "sha256": "bf3e6540d9c8a181617b1a026769060e90086258ebf894b1b8bf2255049437ff"
+  },
+  "p06a_online_diagnostic_04": {
+    "receipts": 1,
+    "original_receipt_sha256": "bd1052d1ed3a49f4d044d2e2b1b277cf8bbff63e93f86f496e43328344c257d0",
+    "files": 8,
+    "sha256": "51139b09ad638e264feb87c41ca6f9f1371ec7a1569900c62c4157189975dfa0"
+  },
+  "p06b_prefix_k5_formal_01": {
+    "receipts": 1,
+    "original_lock": "6831d0ca3fd5de93aa58cf32ab1a22160f6ad7bbefce0e2abe4b446aeea68557",
+    "portable_lock": "b926889be984d122d328f2bb6c0c0386751c64c1c6ae082b801b57b205d74a4e",
+    "updated_task_keys": 3000,
+    "original_receipt_sha256": "d82ad5e0943c6ae92bbe10b2a45b5ca4480f3eafae71795f2d7cad7c389ad853",
+    "files": 3109,
+    "sha256": "c0efb96b6082bdbcd88802f8a2c2da35854357627833a3f8a628cce8a4027404"
+  },
+  "p07_01": {
+    "receipts": 2,
+    "files": 4146,
+    "sha256": "2643a79f4c9ebfd3b62d8d404d78794341abef64560bb39895ede97e6c5f916c"
+  }
+}
